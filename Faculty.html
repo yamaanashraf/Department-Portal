@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Faculty and Staff</title>
+  </head>
+
+  <body class="m-0 p-0">
+
+    <!-----------------------------------------HEADER AND NAVBAR--------------------------------------------->     
+ <header class="header p-4" style="width: auto; background-color:rgb(111, 4, 4) ;">
+         <a class="navbar-brand border-0" href="#" style="transition: transform 0.2s ease-in-out;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">                 
+                <img src="DCIS Logo.png" alt="Logo" style="transition: all 0.3s ease-in-out; width: 300px;" class="border-0">              
+        </a>  
+    </header> 
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top sticky-top shadow-lg transition-all" style="transition: all 0.3s ease-in-out; background-color: rgba(255, 236, 204, 1);">         
+        <div class="container-fluid">                       
+            <button class="navbar-toggler border-info" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.1)'" onmouseout="this.style.backgroundColor='transparent'">                 
+                <span class="navbar-toggler-icon bg-danger"></span>             
+            </button>              
+            
+            <div class="collapse navbar-collapse" id="navbarNav">                 
+                <ul class="navbar-nav ms-auto me-auto flex-row flex-wrap justify-content-center">                     
+                    <li class="nav-item me-3">                        
+                        <a class="nav-link" href="Home.html" style="transition: all 0.3s ease-in-out; position: relative;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-house-door-fill me-2" style="color: black;"></i> 
+                            <b class="text-black"> HOME </b>
+                        </a>                     
+                    </li>                                          
+                    
+                    <li class="nav-item dropdown me-3">                         
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" transition: all 0.3s ease-in-out; color: black;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='black'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-journal-code me-2" style="color: black;"></i> 
+                         <b class="text-black">PROGRAMS </b>  
+                        </a>                         
+                        <ul class="dropdown-menu" style="transition: all 0.3s ease-in-out; border: none; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">BS-Computer and Information Sciences</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">MS-Computer Science</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">MS-Cyber Security</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">Phd-Computer Sciences</a></li>                         
+                        </ul>                     
+                    </li>                      
+                    
+                    <li class="nav-item">                         
+                        <a class="nav-link" href="Faculty.html" style=" transition: all 0.3s ease-in-out;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-people-fill me-2"  style="color: black;"></i>
+                            <b class="text-black"> FACULTY & STAFF</b>
+                        </a>                     
+                    </li>                      
+                    
+                    <li class="nav-item">                         
+                        <a class="nav-link" href="#" style=" transition: all 0.3s ease-in-out;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-search me-2"  style="color: black;"></i>
+                            <b class="text-black">RESEARCH</b>
+                        </a>                     
+                    </li>                                          
+                    
+                    <li class="nav-item">                         
+                        <a class="nav-link" href="#" style=" transition: all 0.3s ease-in-out;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-palette me-2"  style="color: black;"></i>
+                            <b class="text-black"> COURSE</b>
+                        </a>                     
+                    </li>                                          
+                    
+                    <li class="nav-item dropdown">                         
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" transition: all 0.3s ease-in-out; color: black;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='black'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-personal-graduation me-2"  style="color: black;"></i>
+                            <b class="text-black"> STUDENTS</b>
+                        </a>                         
+                        <ul class="dropdown-menu" style="transition: all 0.3s ease-in-out; border: none; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">                             
+                            <li><a class="dropdown-item" href="https://canvas.pieas.edu.pk/login/ldap" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">CANVAS</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">Time Table</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">Documents</a></li>
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">News</a></li>                         
+                        </ul>                     
+                    </li>                                          
+                    
+                    <li class="nav-item">                         
+                        <a class="nav-link" href="Alumini.html" style=" transition: all 0.3s ease-in-out;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                             <i class="bi bi-award me-2"  style="color: black;"></i>
+                           <b class="text-black">   ALUMNI</b>
+                            </a>                     
+                    </li>                      
+                    
+                    <li class="nav-item">                         
+                        <form class="d-flex">                             
+                            <input class="form-control me-2  width-40%" type="text" placeholder="Search" style="transition: all 0.3s ease-in-out;" onfocus="this.style.boxShadow='0 0 0 0.2rem rgba(135, 206, 235, 0.25)'; this.style.borderColor='#87CEEB'" onblur="this.style.boxShadow=''; this.style.borderColor=''">                             
+                           <button class="btn btn-dark px-0" type="button" style="transition: all 0.3s ease-in-out;" onmouseover="this.style.backgroundColor='#495057'; this.style.transform='scale(1.05)'" onmouseout="this.style.backgroundColor='#343a40'; this.style.transform='scale(1)'">                                   
+                                <span class="input-group-text bg-dark text-white border-info" style="background: none !important; border: none !important;">                                       
+                                    <i class="bi bi-search"></i>                                   
+                                </span>
+                            </button>                        
+                        </form>                     
+                    </li>                 
+                </ul>             
+            </div>         
+        </div>     
+    </nav>
+
+
+<!-----------------------------------------Faculty and Staff--------------------------------------------->
+  <!--------------------------------------------------1st row---------------------------------------->
+    <div class="row g-4 justify-content-center pt-2 ms-4">
+            <!-- Dr. Abdul Majid Card -->
+        <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/abdul_majid.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card ms-5 border-0 shadow-lg h-100 position-relative overflow-hidden" 
+                     style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/abdul_majid.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Abdul Majid</h4>
+
+              <!--          <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Electronics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                    Pattern Recognition, Machine learning,<br>
+                                    Bioinformatics, Artificial Neural Networks,<br>
+                                    Genetic Algorithm and Genetic Programming.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">abdulmajiid@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+            <!-- Dr. Asifullah Khan Card -->
+            <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/asifullah_khan.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card border-0 ms-5 shadow-lg h-100 position-relative overflow-hidden" 
+                    style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/asifullah_khan.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Asifullah Khan</h4>
+
+            <!---            <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark"> Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Nuclear Engineering (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Physics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                   Digital Watermarking, Pattern Recognition, <br>
+                                   Genetic Programming, Machine Learning,<br> Bioinformatics, Image Fusion,<br>
+                                   Computational Materials Science.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">asif@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+        </div>
+
+    <!------------------------------------------------Second Row---------------------------------->
+
+    <div class="row g-4 justify-content-center pt-2 ms-4">
+            <!-- Dr. Anila zameer Card -->
+        <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/aneela_zameer.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card ms-5 border-0 shadow-lg h-100 position-relative overflow-hidden" 
+                     style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/aneela_zameer.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Aneela Zameer</h4>
+
+              <!--          <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Electronics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                   Modeling and Simulation of Physical Systems, <br>Stochastic Optimization,
+                                    Evolutionary Computing.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">aneelaz@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+            <!-- Dr. Anila Card -->
+            <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/anila_usman.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card border-0 ms-5 shadow-lg h-100 position-relative overflow-hidden" 
+                    style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/anila_usman.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Anila Usman</h4>
+
+            <!---            <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark"> Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Nuclear Engineering (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Physics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                  Numerical Computing, Parallel/Distributed <br> Computing.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">anila@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+        </div>
+
+    <!------------------------------------------- Third Row ------------------------------------->
+       <div class="row g-4 justify-content-center pt-2 ms-4">
+            <!-- Dr. Abid Card -->
+        <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/Dr. Muhammad Abid.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card ms-5 border-0 shadow-lg h-100 position-relative overflow-hidden" 
+                     style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/Dr. Muhammad Abid.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Abid Mughal</h4>
+
+              <!--          <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Electronics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                    High performance computing using GPUs, CMPs;<br> Parallel programming using
+                                     OpenCL and <br>CUDA; Architectures of GPUs/CMPs.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">mabidm@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+            <!-- Dr. irfan hameed Card -->
+            <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/Irfan_hameed.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card border-0 ms-5 shadow-lg h-100 position-relative overflow-hidden" 
+                    style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/Irfan_hameed.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Irfan Hameed</h4>
+
+            <!---            <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark"> Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Nuclear Engineering (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Physics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                    Software Services Infrastructure, Development <br> of an Integrated Set of
+                                    Information  Systems,<br> Internet and Database Application Software.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">irfan@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+        </div>
+
+<!-------------------------------------------------------Fourth Row----------------------------------->
+
+       <div class="row g-4 justify-content-center pt-2 ms-4">
+            <!-- Dr. javaid -->
+        <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/hod1.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card ms-5 border-0 shadow-lg h-100 position-relative overflow-hidden" 
+                     style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/hod1.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Javaid Khurshid</h4>
+
+              <!--          <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Electronics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                  Artificial Intelligence, Mobile Robots, <br>Multi Robot Systems
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">Javaidk@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+            <!-- Dr. irfanulhaq Card -->
+            <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/irfan_ul_haq.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card border-0 ms-5 shadow-lg h-100 position-relative overflow-hidden" 
+                    style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/irfan_ul_haq.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Irfan-ul-Haq</h4>
+
+            <!---            <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark"> Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Nuclear Engineering (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Physics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                    Cloud Computing, Internet of Things,<br> Information Security, Web Mining,<br>
+                                     Cognitive Computer Science,<br> Self Organizing Systems
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">irfanulhaq@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+        </div>
+
+
+<!------------------------------------------------Fifth Row----------------------------------------->
+       <div class="row g-4 justify-content-center pt-2 ms-4">
+            <!-- Dr. Naeem Card -->
+        <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/naeem_akhter.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card ms-5 border-0 shadow-lg h-100 position-relative overflow-hidden" 
+                     style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/naeem_akhter.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Naeem Akhtar</h4>
+
+              <!--          <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Electronics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                 Tracking, Image Registration and Alignment,<br>
+                                  Visual Surveillance and Navigation, <br> 
+                                  Reconstruction, Virtual and Augmented Reality.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">fac140@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+            <!-- Dr. Kamran Card -->
+            <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/kamran_safdar.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card border-0 ms-5 shadow-lg h-100 position-relative overflow-hidden" 
+                    style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/kamran_safdar.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Kamran Safdar</h4>
+
+            <!---            <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark"> Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Nuclear Engineering (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Physics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                    Computational geometry,<br>straight skeletons and Voronoi diagrams,<br>
+                                     general-purpose computing on graphics<br> processing units (GPGPU),computer graphics<br>
+                                     and geometric modeling, algorithms <br>and mathematical proofs, parallel <br>
+                                     and high-performance computing.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">ksafdar@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+        </div>
+
+<!-------------------------------------------Sixth Row-------------------------------------------->
+       <div class="row g-4 justify-content-center pt-2 ms-4">
+            <!-- Dr. Nauman Card -->
+        <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/nauman_shamim.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card ms-5 border-0 shadow-lg h-100 position-relative overflow-hidden" 
+                     style="width: auto;; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/nauman_shamim.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Nauman Shamim</h4>
+
+              <!--          <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Electronics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-dark lh-base">
+                                 Cyber Security, Information Retrieval,<br> Computer Networking.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">nauman@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+            <!-- Dr. Hanif Card -->
+            <div class="col-lg-6 col-12 p-3 position-relative">
+                <img src="Abdul Majid_files/hanif_durad.jpg" 
+                     alt="Dr. Abdul Majid" 
+                     class="rounded-circle border border-4 border-white shadow position-absolute d-none d-md-block"
+                     style="width: 200px; height: 200px; object-fit: cover; top: 50%; left: -10px; transform: translateY(-50%); z-index: 10;">
+                
+                <div class="card border-0 ms-5 shadow-lg h-100 position-relative overflow-hidden" 
+                    style="width: auto; background-color:rgba(225, 225, 223, 0.669); transition: background-color 0.3s ease;"
+                                                            onmouseenter="this.style.backgroundColor='rgba(224, 191, 28, 0.911)'" 
+                                                            onmouseleave="this.style.backgroundColor='rgba(225, 225, 223, 0.669)'">
+                    
+                    <div class="d-md-none text-center pt-3">
+                        <img src="Abdul Majid_files/hanif_durad.jpg" 
+                             alt="Dr. Abdul Majid" 
+                             class="rounded-circle border border-4 border-white shadow"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    
+                    <div class="card-body text-center p-4 ps-md-5 ms-md-5">
+                        <h4 class="fw-bold mb-4 text-decoration-underline text-black">Dr. Hanif Durad</h4>
+
+            <!---            <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-mortarboard me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Qualification</span>
+                            </div>
+                            <div class="text-center ms-3">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">PhD</span>
+                                    <small class="text-dark"> Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Computer Systems Engineering (GIKI, Topi)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MS</span>
+                                    <small class="text-dark">Nuclear Engineering (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2 fs-6">MSc</span>
+                                    <small class="text-dark">Physics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>
+                        </div>--> 
+
+                        <div class="mb-4">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-search me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Research and Interest</span>
+                            </div>
+                            <div class="text-center">
+                                <small>Computer Networks and Security, <br>Parallel and Grid Computing, <br>
+                                    Computer Architecture.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-center align-items-center mb-3">
+                                <i class="bi bi-envelope-fill me-2 text-black"></i>
+                                <span class="fs-6 fw-semibold text-black">Email</span>
+                            </div>
+                            <div class="text-center">
+                                <small class="text-black fw-medium">hanif@pieas.edu.pk</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+
+        </div>
+ 
+
+    <!------------------------------------------FOOTER-------------------------------------------------->
+       <footer class="p-3 text-light" style="background-color:rgb(111, 4, 4) ;">
+        <div class="container-fluid px-0">
+            <div class="text-center mb-0">
+                <h3 class="fw-bold text-light">
+                    <img src="Abdul Majid_files/PIEAS Round.png" class="rounded" alt="PIEAS logo" width="10%">
+                    Department of Computer and Information Sciences (PIEAS)
+                </h3>
+            </div>
+
+            <h4 class="fw-bold text-light text-center mt-0 pt-0">Follow us</h4>
+            <div class="social-icons">
+                <div class="d-flex justify-content-center gap-3 mb-4 pt-2 flex-wrap">
+                    <a href="https://x.com/PieasOfficial/" class="btn btn-outline-info rounded-circle d-flex align-items-center border-1 justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="Twitter">
+                        <i class="bi bi-twitter"></i>
+                    </a>
+                    <a href="https://www.facebook.com/PIEAS.official.pk/" class="btn btn-outline-info rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/pieas.official/" class="btn btn-outline-info rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/school/pieasofficial/posts/?feedView=all" class="btn btn-outline-info rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCIMMo872c5hsPsIU4Sl5cxg" class="btn btn-outline-info rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="YouTube">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center mb-4">
+                <div class="d-flex justify-content-center gap-4 flex-wrap">
+                    <a href="#" class="link-light text-decoration-none">About</a>
+                    <a href="#" class="link-light text-decoration-none">Academics</a>
+                    <a href="#" class="link-light text-decoration-none">Services</a>
+                    <a href="#" class="link-light text-decoration-none">Contact</a>
+                    <a href="#" class="link-light text-decoration-none">Privacy Policy</a>
+                </div>
+                <br>
+                <div class="text-center">
+                    <small>&copy; 2024 PIEAS DCIS. All rights reserved.</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

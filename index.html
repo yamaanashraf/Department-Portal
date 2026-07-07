@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <title>DCIS</title>
+</head>
+
+<body class="p-0 m-0">
+
+    
+    <!-----------------------------------------HEADER AND NAVBAR--------------------------------------------->   
+    <header class="header p-4" style="width: auto; background-color:rgb(111, 4, 4) ;">
+         <a class="navbar-brand border-0" href="#" style="transition: transform 0.2s ease-in-out;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">                 
+                <img src="DCIS Logo.png" alt="Logo" style="transition: all 0.3s ease-in-out; width: 300px;" class="border-0">              
+        </a>  
+    </header> 
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top sticky-top shadow-lg transition-all" style="transition: all 0.3s ease-in-out; background-color: rgba(255, 236, 204, 1);">         
+        <div class="container-fluid">                       
+            <button class="navbar-toggler border-info" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='rgba(255,255,255,0.1)'" onmouseout="this.style.backgroundColor='transparent'">                 
+                <span class="navbar-toggler-icon bg-danger"></span>             
+            </button>              
+            
+            <div class="collapse navbar-collapse" id="navbarNav">                 
+                <ul class="navbar-nav ms-auto me-auto flex-row flex-wrap justify-content-center">                     
+                    <li class="nav-item me-3">                        
+                        <a class="nav-link" href="Home.html" style="transition: all 0.3s ease-in-out; position: relative;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-house-door-fill me-2" style="color: black;"></i> 
+                            <b class="text-black"> HOME </b>
+                        </a>                     
+                    </li>                                          
+                    
+                    <li class="nav-item dropdown me-3">                         
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" transition: all 0.3s ease-in-out; color: black;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='black'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-journal-code me-2" style="color: black;"></i> 
+                         <b class="text-black">PROGRAMS </b>  
+                        </a>                         
+                        <ul class="dropdown-menu" style="transition: all 0.3s ease-in-out; border: none; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">BS-Computer and Information Sciences</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">MS-Computer Science</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">MS-Cyber Security</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">Phd-Computer Sciences</a></li>                         
+                        </ul>                     
+                    </li>                      
+                    
+                    <li class="nav-item">                         
+                        <a class="nav-link" href="Faculty.html" style=" transition: all 0.3s ease-in-out;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-people-fill me-2"  style="color: black;"></i>
+                            <b class="text-black"> FACULTY & STAFF</b>
+                        </a>                     
+                    </li>                      
+                    
+                    <li class="nav-item">                         
+                        <a class="nav-link" href="#" style=" transition: all 0.3s ease-in-out;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-search me-2"  style="color: black;"></i>
+                            <b class="text-black">RESEARCH</b>
+                        </a>                     
+                    </li>                                          
+                    
+                    <li class="nav-item">                         
+                        <a class="nav-link" href="#" style=" transition: all 0.3s ease-in-out;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-palette me-2"  style="color: black;"></i>
+                            <b class="text-black"> COURSE</b>
+                        </a>                     
+                    </li>                                          
+                    
+                    <li class="nav-item dropdown">                         
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style=" transition: all 0.3s ease-in-out; color: black;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='black'; this.style.transform='translateY(0)'">
+                            <i class="bi bi-personal-graduation me-2"  style="color: black;"></i>
+                            <b class="text-black"> STUDENTS</b>
+                        </a>                         
+                        <ul class="dropdown-menu" style="transition: all 0.3s ease-in-out; border: none; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">                             
+                            <li><a class="dropdown-item" href="https://canvas.pieas.edu.pk/login/ldap" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">CANVAS</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">Time Table</a></li>                             
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">Documents</a></li>
+                            <li><a class="dropdown-item" href="#" style="transition: all 0.2s ease-in-out;" onmouseover="this.style.backgroundColor='#e9ecef'; this.style.paddingLeft='20px'" onmouseout="this.style.backgroundColor=''; this.style.paddingLeft='16px'">News</a></li>                         
+                        </ul>                     
+                    </li>                                          
+                    
+                    <li class="nav-item">                         
+                        <a class="nav-link" href="Alumini.html" style=" transition: all 0.3s ease-in-out;" onmouseover="this.style.color='#87CEEB'; this.style.transform='translateY(-2px)'" onmouseout="this.style.color='blanchedalmond'; this.style.transform='translateY(0)'">
+                             <i class="bi bi-award me-2"  style="color: black;"></i>
+                           <b class="text-black">   ALUMNI</b>
+                            </a>                     
+                    </li>                      
+                    
+                    <li class="nav-item">                         
+                        <form class="d-flex">                             
+                            <input class="form-control me-2  width-40%" type="text" placeholder="Search" style="transition: all 0.3s ease-in-out;" onfocus="this.style.boxShadow='0 0 0 0.2rem rgba(135, 206, 235, 0.25)'; this.style.borderColor='#87CEEB'" onblur="this.style.boxShadow=''; this.style.borderColor=''">                             
+                           <button class="btn btn-dark px-0" type="button" style="transition: all 0.3s ease-in-out;" onmouseover="this.style.backgroundColor='#495057'; this.style.transform='scale(1.05)'" onmouseout="this.style.backgroundColor='#343a40'; this.style.transform='scale(1)'">                                   
+                                <span class="input-group-text bg-dark text-white border-info" style="background: none !important; border: none !important;">                                       
+                                    <i class="bi bi-search"></i>                                   
+                                </span>
+                            </button>                        
+                        </form>                     
+                    </li>                 
+                </ul>             
+            </div>         
+        </div>     
+    </nav>
+
+    <!------------------------------------------------PICTURE------------------------------------------->
+    <div class="container-fluid px-0 position-sticky top-0" style="z-index: -1;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-opacity-25 bg-danger d-flex align-items-center justify-content-center" style="z-index: 1;">
+            <div class="text-center text-white">
+                <h1 class="display-2 fw-bold text-shadow">DCIS</h1>
+                <p class="lead fs-3">Excellence in Computing Education</p>
+            </div>
+        </div>
+        <div class="ratio ratio-16x9">
+            <img class="w-100 h-100"
+                src="Abdul Majid_files/CS.jpeg" 
+                frameborder="0"  
+                allowfullscreen
+                style="object-fit: cover;">
+            </img>
+        </div>
+    </div>
+
+    <!-----------------------------------------------------Welcome------------------------------------------->
+    <div class="container-fluid p-5 bg-light text-black px-0 position-relative" style="text-align: center; z-index: 1;">
+        <h1 class="fw-bold">Welcome!</h1>
+        <p class="lead px-3">
+            The Department of Computer and Information Sciences (DCIS), since its inception in May 2000, aims at
+            imparting quality education, providing opportunities for in-depth study of computer science concepts
+            and theories, and promoting research and development in computer and information sciences. It is offering
+            a four-year bachelor degree program in Computer and Information Sciences (CIS) that is recognized by the 
+            Higher Education Commission (HEC), and accredited by National Computing Education Accreditation Council
+            (NCEAC). Till now, 14 sessions have been completed successfully and 15th batch will graduate this 
+            academic year. Some of these graduates have continued further higher studies in various well-reputed 
+            universities in Pakistan and abroad. Many others have got employment in recognized public and private 
+            sector organizations. DCIS started Ph.D. program in Computer Science, in 2001, and has produced 42 graduates
+            so far. The current enrolment of 28 students in Ph.D. shows the research standing of the department.
+            DCIS is also offering MS Computer Science and MS Cyber Security with specialization in Computational
+            Intelligence and Machine Vision, Scientific Computing, and Information System Security. 09 sessions
+            of MS Computer Science and 03 sessions of MS Cyber Security have been completed successfully.
+        </p>
+    </div>
+
+    <!-------------------------------------DEPARTMENT LEADERSHIPS------------------------------------->
+    <div class="container-fluid p-3 text-black" style="text-align: center; background-color:   rgba(219, 228, 201, 1);">
+        <h1 class="pt-3">Department Leaderships</h1>
+        <br>
+        <div class="table-responsive">
+        <table class="table table-bordered">
+            <tbody>
+                <tr class="d-flex flex-column flex-md-row">
+                    <td class="p-3 border-0 flex-fill">
+                        <img src="Abdul Majid_files/naeem_akhter.jpg" alt="Naeem Akhtar" class="rounded" style="width: 150px;">
+                        <div class="text-center">
+                            <br>
+                            <h4 class="fw-bold mb-3">Dr.Naeem Akhtar<br>MS-Course Coordinator</h4>    
+                            <div class="text-start">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2">PhD</span>
+                                    <small class="text-black">Computer Vision (Vienna Univ of Technology, Austria)</small><br>
+                                    <span class="badge bg-danger me-2">MS</span>
+                                    <small class="text-black">MS IT(PIEAS, Islamabad)</small><br>
+                                    <span class="badge bg-danger me-2">BSc</span>
+                                    <small class="text-black"> BSc (Hons) Agriculture Engg (Univ of Agriculture, Faisalabad)</small>
+                                </div>
+                            </div>
+
+                            <span class="badge fs-6 mb-0 py-2 text-black">
+                                <i class="bi bi-envelope-fill me-2"></i>Email
+                            </span> 
+                            <div class="text-center">
+                                <div class="mb-2">
+                                    <small class="text-black">fac140@pieas.edu.pk</small> 
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+
+                    <!-- style="background-color: rgba(255, 236, 204, 1);"-->
+
+                    <td class="p-3 border-1 flex-fill">
+                        <img src="Abdul Majid_files/nauman_shamim.jpg" alt="Nauman Shamim" class="rounded" style="width: 150px;">
+                        <div class="text-center">
+                            <br>
+                            <h4 class="fw-bold mb-3">Dr.Nauman Shamim<br>BS-Course Coordinator</h4>    
+                            <div class="text-start">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2">PhD</span>
+                                    <small class="text-black">Computer Science(FAST, Islamabad)</small><br>
+                                    <span class="badge bg-danger me-2">MS</span>
+                                    <small class="text-black">Computer Science(NUST, Islamabad)</small><br>
+                                    <span class="badge bg-danger me-2">BS</span>
+                                    <small class="text-black">Computer Science(BZU, Islamabad)</small>
+                                </div>
+                            </div>  
+
+                            <span class="badge fs-6 mb-0 py-2 text-black">
+                                <i class="bi bi-envelope-fill me-2"></i>Email
+                            </span> 
+                            <div class="text-center">
+                                <div class="mb-2">
+                                    <small class="text-black">nauman@pieas.edu.pk</small> 
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+
+                    <td class="p-3 border-1 flex-fill">
+                        <img src="Abdul Majid_files/hod1.jpg" alt="Javaid Khurshid" class="rounded" style="width: 160px;">
+                        <div class="text-center">
+                            <br>
+                            <h4 class="fw-bold mb-3">Dr.Javaid Khurshid<br>Head of Department</h4>    
+                            <div class="text-start">
+                                <div class="mb-2">
+                                    <span class="badge bg-danger me-2">PhD</span>
+                                    <small class="text-black"> Computer Application Technology (HIT, China)</small><br>
+                                    <span class="badge bg-danger me-2">MS</span>
+                                    <small class="text-black"> System Engineering (Quaid-i-Azam Univ, Islamabad)</small><br>
+                                    <span class="badge bg-danger me-2">MSc</span>
+                                    <small class="text-black"> Electronics (Quaid-i-Azam Univ, Islamabad)</small>
+                                </div>
+                            </div>  
+
+                            <span class="badge fs-6 mb-0 py-2 text-black">
+                                <i class="bi bi-envelope-fill me-2"></i>Email
+                            </span> 
+                            <div class="text-center">
+                                <div class="mb-2">
+                                    <small class="text-black">Javaidk@pieas.edu.pk</small> 
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        </div>
+    </div>
+
+    <!------------------------------------------FOOTER-------------------------------------------------->
+    <footer class="p-3 text-light" style="background-color:rgb(111, 4, 4) ;">
+        <div class="container-fluid px-0">
+            <div class="text-center mb-0">
+                <h3 class="fw-bold text-light">
+                    <img src="Abdul Majid_files/PIEAS Round.png" class="rounded" alt="PIEAS logo" width="10%">
+                    Department of Computer and Information Sciences (PIEAS)
+                </h3>
+            </div>
+
+            <h4 class="fw-bold text-light text-center mt-0 pt-0">Follow us</h4>
+            <div class="social-icons">
+                <div class="d-flex justify-content-center gap-3 mb-4 pt-2 flex-wrap">
+                    <a href="https://x.com/PieasOfficial/" class="btn btn-outline-info rounded-circle d-flex align-items-center border-1 justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="Twitter">
+                        <i class="bi bi-twitter"></i>
+                    </a>
+                    <a href="https://www.facebook.com/PIEAS.official.pk/" class="btn btn-outline-info rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/pieas.official/" class="btn btn-outline-info rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/school/pieasofficial/posts/?feedView=all" class="btn btn-outline-info rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="LinkedIn">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCIMMo872c5hsPsIU4Sl5cxg" class="btn btn-outline-info rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; color: black; border-color:black ;" title="YouTube">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center mb-4">
+                <div class="d-flex justify-content-center gap-4 flex-wrap">
+                    <a href="#" class="link-light text-decoration-none">About</a>
+                    <a href="#" class="link-light text-decoration-none">Academics</a>
+                    <a href="#" class="link-light text-decoration-none">Services</a>
+                    <a href="#" class="link-light text-decoration-none">Contact</a>
+                    <a href="#" class="link-light text-decoration-none">Privacy Policy</a>
+                </div>
+                <br>
+                <div class="text-center">
+                    <small>&copy; 2024 PIEAS DCIS. All rights reserved.</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

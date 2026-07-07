@@ -1,0 +1,120 @@
+/*
+.navbar-inverse{
+background-color: darkslategrey;
+}
+
+.navbar-nav{
+background-color:#DF382C;
+}
+
+.navbar{
+ border-radius:0px;
+}
+
+.navbar-inverse .navbar-nav >li >a{
+color:#FFF;
+font-weight: bold;
+}
+
+.navbar-inverse .navbar-nav >li >a:hover,
+.navbar-inverse .navbar-nav >li >a:focus
+{
+background-color: #E4584E;    
+color:#FFFFFF;
+}
+
+.navbar-inverse .navbar-nav >  .open >a,
+.navbar-inverse .navbar-nav >  .open >a:hover,
+.navbar-inverse .navbar-nav >  .open >a:focus
+{
+background-color:darkslategrey;
+}
+
+.dropdown-menu{
+background-color: darkslategrey;
+}
+
+.dropdown-menu >li>a{
+color:white;
+}
+
+.dropdown-menu >li>a:focus,
+.dropdown-menu >li>a:hover{
+color:white;    
+background-color:#DF382C;
+}
+.navbar-inverse .navbar-brand{
+color:white;
+} */
+        .navbar-inverse{
+            background-color:#003366;
+            border-color:#666;
+        }
+        .navbar-inverse .navbar-nav >li >a{
+            color:#FFF;
+        }
+ 
+        .navbar-inverse .navbar-nav >li >a:hover,
+        .navbar-inverse .navbar-nav >li >a:focus
+        {
+            background-color: #3C5383;    
+            color:#FFFFFF;
+        }
+
+        .navbar-inverse .navbar-nav >  .open > a,
+        .navbar-inverse .navbar-nav >  .open > a:hover,
+        .navbar-inverse .navbar-nav >  .open > a:focus
+        {
+            background-color:#3C5383;
+        }
+
+body{
+padding-top: 0px;
+    
+
+}
+
+.jumbotron{
+padding-top:30px;    
+padding-bottom: 20px;
+margin-bottom: 0px;
+background-color: #FFF
+}
+
+.page-header{
+color:darkorange;
+}
+
+/*
+.glyphicon {
+   margin-right: 4px !important; /*override*/
+} */
+
+.pagination .glyphicon {
+margin-right: 0px !important; /*override*/
+}
+
+.pagination a {
+color: #555;
+}
+/*
+.panel ul {
+padding: 0px;
+margin: 0px;
+list-style: none;
+}
+ol,ul {list-style:none;}
+*/
+
+.news-item {
+padding: 4px 4px;
+margin: 0px;
+border-bottom: 1px dotted #555;
+}
+.navbar-brand{
+font-size: 12px;
+}
+
+.panel {
+    border: 0;
+}
